@@ -1,0 +1,8 @@
+manifold3d
+trimesh
+shapely>=2
+scipy
+scikit-image
+fast-simplification
+matplotlib
+numpy
